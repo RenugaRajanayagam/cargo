@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | SQ International Cargo (Pvt) Limited</title>
+<meta name="description" content="Contact SQ International Cargo (Pvt) Limited in Trincomalee, Sri Lanka for cargo services between Sri Lanka and Qatar. Send your enquiry directly on WhatsApp.">
+<meta property="og:title" content="Contact Us | SQ International Cargo (Pvt) Limited"><meta property="og:description" content="Send your cargo enquiry directly on WhatsApp."><meta property="og:type" content="website">
+<link rel="icon" href="images/logo.png.jpeg">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><script src="js/tw.js"></script>
+<link rel="stylesheet" href="css/style.css">
+<style>body.ta{font-family:'Noto Sans Tamil','Manrope',sans-serif}</style>
+</head><body class="bg-white antialiased">
+<div id="site-header"></div><main>
+
+<!-- HERO -->
+<section class="relative isolate overflow-hidden bg-navy-950">
+  <img data-img="land" alt="Cargo truck on the road" class="absolute inset-0 -z-20 h-full w-full object-cover">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950/95 via-navy-900/85 to-navy-800/50"></div>
+  <div class="wrap py-20 sm:py-24">
+    <div class="flex flex-wrap items-center gap-3">
+      <p class="text-sm font-bold uppercase tracking-widest text-accent">Contact Us</p>
+      <button id="lang" type="button" class="rounded-full border border-white/40 px-4 py-1 text-xs font-bold text-white transition hover:bg-white hover:text-navy-900" aria-label="Switch language">தமிழ்</button>
+    </div>
+    <h1 class="mt-4 max-w-3xl text-4xl font-extrabold leading-tight !text-white sm:text-5xl" data-ta="உங்கள் சரக்கு பற்றி எங்களிடம் சொல்லுங்கள்">Tell us about your cargo</h1>
+    <p class="mt-4 max-w-2xl text-lg text-slate-200" data-ta="உங்கள் விவரங்களை நிரப்பினால், அவை நேரடியாக எங்கள் WhatsApp-க்கு செல்லும்.">Fill in your details and your enquiry goes straight to our WhatsApp.</p>
+  </div>
+</section>
+
+<!-- CONTACT CARDS -->
+<section class="relative z-10 -mt-10"><div class="wrap">
+  <div id="cards" class="grid gap-4 sm:grid-cols-3"></div>
+</div></section>
+
+<!-- FORM + MAP -->
+<section class="py-20"><div class="wrap grid gap-10 lg:grid-cols-5">
+  <form id="enquiry-form" novalidate class="reveal space-y-5 rounded-3xl bg-white p-6 shadow-xl ring-1 ring-slate-100 sm:p-8 lg:col-span-3">
+    <div>
+      <h2 class="text-2xl font-extrabold" data-ta="விசாரணை அனுப்புங்கள்">Send an enquiry</h2>
+      <p class="mt-1 text-sm text-slate-500" data-ta="அனுப்பு என்பதை அழுத்தினால் WhatsApp திறக்கும்.">Pressing send opens WhatsApp with your message ready.</p>
+    </div>
+    <div class="grid gap-5 sm:grid-cols-2">
+      <div><label for="name" class="mb-1 block text-sm font-semibold text-navy-900" data-ta="முழுப் பெயர்">Full Name</label><input id="name" name="name" type="text" autocomplete="name" class="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:ring-2 focus:ring-accent"><p data-err="name" class="mt-1 text-sm text-red-600"></p></div>
+      <div><label for="phone" class="mb-1 block text-sm font-semibold text-navy-900" data-ta="தொலைபேசி">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" class="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:ring-2 focus:ring-accent"><p data-err="phone" class="mt-1 text-sm text-red-600"></p></div>
+    </div>
+    <div class="grid gap-5 sm:grid-cols-2">
+      <div><label for="email" class="mb-1 block text-sm font-semibold text-navy-900" data-ta="மின்னஞ்சல்">Email</label><input id="email" name="email" type="email" autocomplete="email" class="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:ring-2 focus:ring-accent"><p data-err="email" class="mt-1 text-sm text-red-600"></p></div>
+      <div><label for="subject" class="mb-1 block text-sm font-semibold text-navy-900" data-ta="தலைப்பு">Subject</label><input id="subject" name="subject" type="text" class="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:ring-2 focus:ring-accent"><p data-err="subject" class="mt-1 text-sm text-red-600"></p></div>
+    </div>
+    <div><label for="message" class="mb-1 block text-sm font-semibold text-navy-900" data-ta="செய்தி">Message</label><textarea id="message" name="message" rows="5" class="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:ring-2 focus:ring-accent"></textarea><p data-err="message" class="mt-1 text-sm text-red-600"></p></div>
+    <div id="form-status" role="alert" class="hidden"></div>
+    <button type="submit" class="btn btn-accent w-full sm:w-auto"><i data-lucide="message-circle" class="h-5 w-5"></i><span data-ta="WhatsApp மூலம் அனுப்பு">Send via WhatsApp</span></button>
+  </form>
+
+  <div class="reveal lg:col-span-2">
+    <h2 class="text-2xl font-extrabold" data-ta="எங்களைக் கண்டுபிடிக்க">Find us</h2>
+    <p id="addr" class="mt-2 text-slate-600"></p>
+    <div class="mt-6 aspect-[4/3] overflow-hidden rounded-2xl bg-slate-100 shadow-lg ring-1 ring-slate-200">
+      <iframe title="Our location on Google Maps" src="https://maps.google.com/maps?q=Kinniya+Main+Road,+Trincomalee,+Sri+Lanka&output=embed" class="h-full w-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="mt-6 rounded-2xl bg-navy-900 p-6 text-white">
+      <p class="text-lg font-bold" data-ta="இலங்கை ⇄ கட்டார்">Sri Lanka ⇄ Qatar</p>
+      <p class="mt-1 text-sm text-slate-300">Your Global Cargo Partner</p>
+    </div>
+  </div>
+</div></section>
+
+</main><div id="site-footer"></div>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.453.0/dist/umd/lucide.min.js"></script>
+<script src="js/config.js"></script>
+<script>
+// Contact cards + address, rendered from js/config.js (runs before main.js so icons are picked up)
+const CARDS = [
+  ['map-pin', 'Address', 'முகவரி', SITE.address, null],
+  ['phone', 'Telephone', 'தொலைபேசி', SITE.phone, 'tel:+' + SITE.whatsappNumber],
+  ['mail', 'Email', 'மின்னஞ்சல்', SITE.email, 'mailto:' + SITE.email],
+];
+document.getElementById('cards').innerHTML = CARDS.map(([i, t, ta, v, href]) => `
+<div class="reveal flex items-start gap-4 rounded-2xl bg-white p-6 shadow-xl ring-1 ring-slate-100">
+  <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent text-white"><i data-lucide="${i}"></i></span>
+  <div class="min-w-0"><p class="text-sm font-bold uppercase tracking-wider text-slate-500" data-ta="${ta}">${t}</p>
+  ${href ? `<a href="${href}" class="break-words font-bold text-navy-900 hover:text-accent">${v}</a>` : `<p class="font-bold text-navy-900">${v}</p>`}</div>
+</div>`).join('');
+document.getElementById('addr').textContent = SITE.address;
+</script>
+<script src="js/main.js"></script>
+<script>
+// Enquiry form: validate, then open WhatsApp with the filled details
+(() => {
+  const form = document.getElementById('enquiry-form'), status = document.getElementById('form-status');
+  const rules = {
+    name: v => v.trim().length >= 2 || 'Please enter your full name.',
+    phone: v => /^[+\d][\d\s()-]{6,}$/.test(v.trim()) || 'Please enter a valid phone number.',
+    email: v => /^\S+@\S+\.\S+$/.test(v.trim()) || 'Please enter a valid email address.',
+    subject: v => v.trim().length >= 3 || 'Please enter a subject.',
+    message: v => v.trim().length >= 10 || 'Message should be at least 10 characters.',
+  };
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    status.className = 'hidden';
+    let ok = true;
+    for (const k in rules) {
+      const f = form.elements[k], r = rules[k](f.value);
+      document.querySelector(`[data-err="${k}"]`).textContent = r === true ? '' : r;
+      f.classList.toggle('border-red-400', r !== true);
+      if (r !== true) ok = false;
+    }
+    if (!ok) return;
+    const v = Object.fromEntries(new FormData(form));
+    const text = `*New enquiry from website*\n\n*Name:* ${v.name.trim()}\n*Phone:* ${v.phone.trim()}\n*Email:* ${v.email.trim()}\n*Subject:* ${v.subject.trim()}\n\n*Message:*\n${v.message.trim()}`;
+    const url = `https://wa.me/${SITE.whatsappNumber}?text=${encodeURIComponent(text)}`;
+    const w = window.open(url, '_blank', 'noopener');
+    status.className = 'rounded-lg bg-green-50 p-4 text-sm text-green-800';
+    status.innerHTML = w
+      ? 'WhatsApp is opening with your details. Please press <strong>Send</strong> in WhatsApp to deliver your message.'
+      : `Your browser blocked the pop-up. <a class="font-bold underline" href="${url}" target="_blank" rel="noopener">Click here to open WhatsApp</a>.`;
+    form.reset();
+  });
+
+  // English <-> Tamil toggle
+  const els = [...document.querySelectorAll('[data-ta]')];
+  els.forEach(e => (e.dataset.en = e.textContent));
+  const btn = document.getElementById('lang');
+  let ta = false;
+  btn.addEventListener('click', () => {
+    ta = !ta;
+    els.forEach(e => (e.textContent = ta ? e.dataset.ta : e.dataset.en));
+    document.body.classList.toggle('ta', ta);
+    document.documentElement.lang = ta ? 'ta' : 'en';
+    btn.textContent = ta ? 'English' : 'தமிழ்';
+  });
+})();
+</script>
+</body></html>
